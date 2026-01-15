@@ -13,19 +13,30 @@
      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
      <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100&display=swap" rel="stylesheet">
     <!-- fonts links -->
-     <link rel="stylesheet" href="https://cdn.js.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
      <!-- this is icons links -->
-
+      <link rel="stylesheet" href=" https://fontawesome.com">
      <!-- this is icons links -->
 </head>
 <body>
     <div class="all"></div>
-    <!-- navbar start -->
+    
+    <!-- ============================================ -->
+    <!-- CONFLICT RESOLVED: Removed git merge markers -->
+    <!-- Kept version from 'coffee-shop' branch -->
+    <!-- ============================================ -->
+    
+    <!-- Navbar Start -->
 <nav class="navbar navbar-expand-lg" id="navbar">
   <div class="container-fluid">
-    <a class="navbar-brand" href="#" id="logo"><img src="/images/coffee logoo.jfif" alt=""></a>
+    <a class="navbar-brand" href="#" id="logo">
+      <img src="/images/coffee logoo.jfif" alt="">
+    </a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span><i class="fa-solid fa-bars" style="color: rgb(44, 36, 22); font-size: 23px;"></i></span>
+      <span>
+        <i class="fa-solid fa-bars" style="color: rgb(44, 36, 22); font-size: 23px;"></i>
+      </span>
+      <img id="nav-icon" src="/images/nav icon.webp" alt="Menu Icon">
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
       <ul class="navbar-nav me-auto mb-2 mb-lg-0">
@@ -51,14 +62,16 @@
           <a class="nav-link" href="#blogs">Blogs</a>
         </li>
       </ul>
+
       <form class="d-flex">
         <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <br>
         <button class="btn btn-outline-success" type="submit">Search</button>
       </form>
     </div>
   </div>
 </nav>
-<!-- navbar end -->
+<!-- Navbar End -->
 
      <!-- home section start -->
       <section id="home">
@@ -67,32 +80,30 @@
           <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus 
             <br>aliquam dicta est cumque, velit repellat incidunt ?
           </p>
+          <br><br><br>
           <button id="btn">Shop Now</button>
         </div>
       </section>
      <!-- home section end -->
 
      <!-- about section start -->
-<section id="about">
-  <div class="container">
-      <div class="row">
-          <div class="col-md-6">
-              <div class="card">
-                  <img src="./images/about.jfif" alt="About Our Coffee" />
+     <section id="about" class="fade-in-container">
+      <div class="container">
+          <div class="row">
+              <div class="col-md-6">
+                  <div class="card fade-in">
+                      <img src="./images/about.jfif" alt="About Our Coffee" />
+                  </div>
+              </div>
+              <div class="col-md-6 fade-in">
+                  <h3>What makes Our coffee special?</h3>
+                  <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                  <button id="about-btn">Learn more</button>
               </div>
           </div>
-
-          <div class="col-md-6">
-              <h3>What makes Our coffee special?</h3>
-              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
-                  <br><br>Tenetur eius odit ab quisquam distinctio amet omnis ratione nemo fugit? 
-                  <br><br>Iste totam numquam eveniet tenetur iusto quam facere voluptatem sapiente sunt?
-              </p>
-              <button id="about-btn">Learn more</button>
-          </div>
       </div>
-  </div>
-</section>
+  </section>
+  
 <!-- about section end -->
 
      <!-- top card start -->
@@ -293,7 +304,12 @@
                   </div>
 
                   <h3>Coffee</h3>
-                  <p>$99 <strike>$100</strike> <span class="fa-solid fa-cart shopping"></span></p>
+                  <p>
+                     $99 <strike>$100</strike> <span class="fa-solid fa-cart shopping" style="margin-left: 10px;"></span>
+                    <img src="./Images/shopping_icon.png" alt="icon" style="width: 20px; height: 18px; vertical-align: middle; margin-right: 25px;">
+                   
+                  </p>
+                  
                   
                 </div>
 
@@ -539,7 +555,7 @@
     <div class="row mt-4">
       <div class="col-md-12 text-center">
         <hr style="border-top: 1px solid white; margin-bottom: 20px;">
-        <p class="credits">Copyright &copy; 2024 Your Company Name. All rights reserved.</p>
+        <p class="credits">Copyright &copy; 2025 Your Company Name. All rights reserved.</p>
       </div>
     </div>
   </div>
@@ -561,4 +577,3 @@
 
 </body>
 </html>
-
